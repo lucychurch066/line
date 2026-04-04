@@ -1,3 +1,1 @@
-https://line.me/ti/p/gATyHscEM6
-https://line.me/ti/p/QcR8rU-Scz
-https://line.me/ti/p/9e2aMSYPnb
+https://api.whatsapp.com/send/?phone=18782310234&text&app_absent=0
